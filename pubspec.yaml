@@ -1,0 +1,31 @@
+name: submission
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.1.2
+  image_picker: ^1.2.0
+  image_cropper: ^11.0.0
+  tflite_flutter: ^0.12.1
+  camera: ^0.11.2
+  image: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
